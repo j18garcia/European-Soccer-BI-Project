@@ -1,0 +1,84 @@
+team_name,total_matches,total_goals_conceded,clean_sheets,avg_goals_conceded,clean_sheet_pct
+FC Bayern Munich,170,98,98,0.58,57.65
+Atlético Madrid,190,150,98,0.79,51.58
+FC Barcelona,190,152,86,0.80,45.26
+Manchester City,190,179,81,0.94,42.63
+Real Madrid CF,190,184,70,0.97,36.84
+Manchester United,190,191,75,1.01,39.47
+Chelsea,190,197,68,1.04,35.79
+Arsenal,190,199,75,1.05,39.47
+Borussia Dortmund,170,181,57,1.06,33.53
+Villarreal CF,152,169,52,1.11,34.21
+Borussia Mönchengladbach,170,192,55,1.13,32.35
+Bayer 04 Leverkusen,170,201,58,1.18,34.12
+Southampton,152,180,49,1.18,32.24
+Everton,190,224,58,1.18,30.53
+Tottenham Hotspur,190,226,59,1.19,31.05
+Leicester City,76,91,25,1.20,32.89
+Liverpool,190,231,63,1.22,33.16
+Málaga CF,190,232,57,1.22,30.00
+Valencia CF,190,231,55,1.22,28.95
+FC Ingolstadt 04,34,42,10,1.24,29.41
+Athletic Club de Bilbao,190,242,57,1.27,30.00
+Sevilla FC,190,248,56,1.31,29.47
+Watford,38,50,11,1.32,28.95
+Stoke City,190,250,49,1.32,25.79
+Crystal Palace,114,150,27,1.32,23.68
+West Ham United,152,202,45,1.33,29.61
+FC Schalke 04,170,226,48,1.33,28.24
+Real Sociedad,190,255,55,1.34,28.95
+Swansea City,190,257,54,1.35,28.42
+Hull City,76,104,20,1.37,26.32
+RC Celta de Vigo,152,209,35,1.38,23.03
+UD Las Palmas,38,53,11,1.39,28.95
+Burnley,38,53,10,1.39,26.32
+1. FSV Mainz 05,170,238,48,1.40,28.24
+West Bromwich Albion,190,267,52,1.41,27.37
+FC Augsburg,170,242,45,1.42,26.47
+Sunderland,190,275,54,1.45,28.42
+VfL Wolfsburg,170,249,34,1.46,20.00
+Elche CF,76,112,20,1.47,26.32
+RCD Espanyol,190,284,52,1.49,27.37
+Levante UD,190,287,51,1.51,26.84
+Hertha BSC Berlin,136,206,36,1.51,26.47
+CA Osasuna,114,173,31,1.52,27.19
+SD Eibar,76,116,15,1.53,19.74
+SC Freiburg,136,209,36,1.54,26.47
+1. FC Köln,102,157,27,1.54,26.47
+Getafe CF,190,293,42,1.54,22.11
+Real Valladolid,76,118,21,1.55,27.63
+RCD Mallorca,76,118,17,1.55,22.37
+SV Darmstadt 98,34,53,8,1.56,23.53
+Granada CF,190,299,45,1.57,23.68
+Real Betis Balompié,152,242,41,1.59,26.97
+1. FC Kaiserslautern,34,54,4,1.59,11.76
+Eintracht Frankfurt,136,217,31,1.60,22.79
+Newcastle United,190,306,47,1.61,24.74
+Real Zaragoza,76,123,16,1.62,21.05
+1. FC Nürnberg,102,166,20,1.63,19.61
+Hamburger SV,170,281,38,1.65,22.35
+Racing Santander,38,63,10,1.66,26.32
+Aston Villa,190,316,39,1.66,20.53
+Norwich City,152,253,30,1.66,19.74
+Hannover 96,170,284,33,1.67,19.41
+RC Deportivo de La Coruña,114,191,27,1.68,23.68
+Fortuna Düsseldorf,34,57,8,1.68,23.53
+Fulham,114,196,24,1.72,21.05
+TSG 1899 Hoffenheim,170,293,32,1.72,18.82
+Real Sporting de Gijón,76,131,11,1.72,14.47
+VfB Stuttgart,170,298,31,1.75,18.24
+Queens Park Rangers,114,199,20,1.75,17.54
+Bournemouth,38,67,7,1.76,18.42
+Eintracht Braunschweig,34,60,6,1.76,17.65
+SpVgg Greuther Fürth,34,60,5,1.76,14.71
+UD Almería,76,135,18,1.78,23.68
+Wigan Athletic,76,135,13,1.78,17.11
+Córdoba CF,38,68,7,1.79,18.42
+SV Werder Bremen,170,320,27,1.88,15.88
+Rayo Vallecano,190,360,45,1.89,23.68
+SC Paderborn 07,34,65,6,1.91,17.65
+Reading,38,73,5,1.92,13.16
+Cardiff City,38,74,7,1.95,18.42
+Bolton Wanderers,38,77,3,2.03,7.89
+Blackburn Rovers,38,78,3,2.05,7.89
+Wolverhampton Wanderers,38,82,4,2.16,10.53
