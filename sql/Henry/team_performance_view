@@ -1,0 +1,47 @@
+CREATE VIEW dbo.vw_TeamPerformance AS
+SELECT
+    t.team_id,
+    t.team_long_name,
+    COUNT(m.match_id) AS MatchesPlayed,
+
+    SUM(CASE
+        WHEN (t.team_id = m.home_team_id
+            AND m.home_team_goal > m.away_team_goal)
+          OR (t.team_id = m.away_team_id
+            AND m.away_team_goal > m.home_team_goal)
+        THEN 1 ELSE 0
+    END) AS Wins,
+
+    SUM(CASE
+        WHEN (t.team_id = m.home_team_id
+            AND m.home_team_goal < m.away_team_goal)
+          OR (t.team_id = m.away_team_id
+            AND m.away_team_goal < m.home_team_goal)
+        THEN 1 ELSE 0
+    END) AS Losses,
+
+    SUM(CASE
+        WHEN m.home_team_goal = m.away_team_goal
+        THEN 1 ELSE 0
+    END) AS Draws,
+
+    CAST(
+        100.0 * SUM(CASE
+            WHEN (t.team_id = m.home_team_id
+                AND m.home_team_goal > m.away_team_goal)
+              OR (t.team_id = m.away_team_id
+                AND m.away_team_goal > m.home_team_goal)
+            THEN 1 ELSE 0
+        END) / NULLIF(COUNT(m.match_id), 0)
+        AS DECIMAL(5,2)
+    ) AS WinPercentage
+
+FROM dbo.Team t
+LEFT JOIN dbo.[Match] m
+    ON t.team_id = m.home_team_id
+    OR t.team_id = m.away_team_id
+
+GROUP BY
+    t.team_id,
+    t.team_long_name;
+GO
