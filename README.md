@@ -95,6 +95,21 @@ EXEC dbo.usp_GetLeagueSeasonStats @LeagueName = 'England Premier League';
 - [Top 10 Home-Field Advantages](visualizations/Henry/Top10HomeFieldadvantage.png) — Henry.
 - [Defensive Performance](visualizations/Henry/top%2010%20clean%20sheet%20teams.png) — additional supporting chart by Henry.
 
+
+### Visualization 1 — Recurrent Mid-Table Clubs
+
+![Recurrent Mid-Table Clubs Above League Average](visualizations/jose_luis/JL_V01_Recurrent_Mid_Table_Clubs.png)
+
+This chart identifies clubs that repeatedly finished in mid-table positions while performing above their league's average points per match.
+
+### Visualization 2 — Performance Improvement
+
+![Top 7 Clubs by Points Per Match Improvement](visualizations/jose_luis/JL_V02_Performance_Improvement.png)
+
+This chart compares the change in points per match between 2011/12 and 2015/16, highlighting clubs with the greatest improvement.
+
+
+
 ## How to Reproduce
 
 1. Download the [BACPAC file](Database%20File/EuropeanSoccerBI.bacpac) and import it into a compatible Azure SQL / SQL Server environment.
