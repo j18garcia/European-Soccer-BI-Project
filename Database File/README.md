@@ -33,7 +33,7 @@ The relational database contains six tables:
 
 The BACPAC file will contain the database schema and data, allowing the database to be imported into a compatible SQL environment for reproducing the project's analyses.
 
-**Status:** Pending export and upload.
+**Status:** Exported from Azure SQL Database and uploaded to GitHub on December 2, 2026.
 
 ## Project Team
 
