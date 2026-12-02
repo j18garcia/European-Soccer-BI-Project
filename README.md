@@ -68,27 +68,32 @@ ORDER BY WinPercentage DESC;
 -- Stored procedure examples
 EXEC dbo.usp_GetLeagueSeasonStats;
 EXEC dbo.usp_GetLeagueSeasonStats @LeagueName = 'England Premier League';
+
 Visualizations
 - [Recurrent Mid-Table Clubs](visualizations/jose_luis/JL_V01_Recurrent_Mid_Table_Clubs.png) — Jose Luis.
 - [Top 7 Clubs by PPM Improvement](visualizations/jose_luis/JL_V02_Performance_Improvement.png) — Jose Luis.
 - [Goals per Match by League and Season](visualizations/octavio/V3_goals_per_match_by_league_season.png) — Octavio.
 - [Top 10 Home-Field Advantages](visualizations/Henry/Top10HomeFieldadvantage.png) — Henry.
 - [Defensive Performance](visualizations/Henry/top%2010%20clean%20sheet%20teams.png) — additional supporting chart by Henry.
-How to Reproduce
-1. Download the [BACPAC file](Database%20File/EuropeanSoccerBI.bacpac) and import it into a compatible Azure SQL / SQL Server environment.
-2. Confirm the six tables, View and Stored Procedure are available.
-3. Open the [consolidated SQL file](sql/European_Soccer_BI_Final_Queries.sql) in VS Code with the MSSQL extension, connected to the imported database.
-4. Execute the 12 query sections and compare the results with the files in [Results](results/) and [Evidence](evidence/). The script also contains View and Stored Procedure definitions.
-Reproducibility note: The BACPAC was exported from Azure SQL and published here; an independent clean import has not been documented.
-Business Implications and Limitations
-Historical performance may help shortlist clubs for further commercial research. Before recommending sponsorship investment, companies would also need current audience metrics, fan demographics, commercial terms, brand fit, media reach and financial data. This dataset covers 2011/12–2015/16, not current results; tactical snapshots are descriptive, and results do not establish a causal relationship with commercial success.
+
+Database and Project Files
+The EuropeanSoccerBI.bacpac file contains the database schema and data used for this project.
+The consolidated SQL script includes all 12 business queries, one SQL View, and one Stored Procedure.
+All supporting SQL scripts, query results, execution evidence, and visualizations are available in their respective GitHub folders.
+Database BACPAC
+Consolidated SQL Script
+Query Results
+SQL Evidence
+Visualizations
+
 Generative AI Use
-Generative AI tools supported data-preparation and Azure migration planning, GitHub organization, business-question framing, documentation, presentation drafting, and SQL drafting, revision and troubleshooting. Team members reviewed and executed the analyses and remain responsible for understanding and explaining the submitted work. AI use and any course restrictions should be discussed with the instructor as appropriate.
+Generative AI tools supported data-preparation and Azure migration planning, GitHub organization, business-question framing, documentation, presentation drafting, revision and troubleshooting. Team members reviewed and executed the analyses and remain responsible for understanding and explaining the submitted work. 
+
 Team and Submission
 - Jose Luis Garcia: JL-Q01–JL-Q04, two visualizations, BACPAC export, SQL integration and documentation.
 - Octavio Pedraza: O1–O4, Stored Procedure, offensive analysis and visualization, presentation coordination.
 - Henry Regalado: H1–H4, SQL View, home/away, defense and tactical analysis, visualizations.
-Presentation: approximately 10 minutes for the team, followed by Q&A. The final slide deck will be published in Presentation/; the repository URL and teammate names are to be submitted in Canvas as instructed.
+
 References
 - European Soccer Database — Kaggle
 - Microsoft Azure SQL Database documentation
