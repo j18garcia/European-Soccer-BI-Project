@@ -110,7 +110,7 @@ Historical performance may help **shortlist** clubs for further commercial resea
 
 ## Generative AI Use
 
-Generative AI tools supported data-preparation and Azure migration planning, GitHub organization, business-question framing, documentation, presentation drafting, and SQL drafting, revision and troubleshooting. Team members reviewed and executed the analyses and remain responsible for understanding and explaining the submitted work. AI use and any course restrictions should be discussed with the instructor as appropriate.
+Generative AI tools supported data-preparation and Azure migration planning, GitHub organization, business-question framing, documentation, presentation drafting, revision and troubleshooting. Team members reviewed and executed the analyses and remain responsible for understanding and explaining the submitted work. 
 
 ## Team and Submission
 
