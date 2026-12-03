@@ -93,7 +93,7 @@ EXEC dbo.usp_GetLeagueSeasonStats @LeagueName = 'England Premier League';
 - [Top 7 Clubs by PPM Improvement](visualizations/jose_luis/JL_V02_Performance_Improvement.png) — Jose Luis.
 - [Goals per Match by League and Season](visualizations/octavio/V3_goals_per_match_by_league_season.png) — Octavio.
 - [Top 10 Home-Field Advantages](visualizations/Henry/Top10HomeFieldadvantage.png) — Henry.
-- [Defensive Performance](visualizations/Henry/top%2010%20clean%20sheet%20teams.png) — additional supporting chart by Henry.
+- [Defensive Performance](visualizations/Henry/Top%2010%20teams%20with%20the%20lowest%20goals%20conceded%20per%20match.png) — additional supporting chart by Henry.
 
 
 ### Visualization 1 — Recurrent Mid-Table Clubs
