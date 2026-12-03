@@ -38,7 +38,7 @@ We limited the original dataset to these leagues and seasons, prepared identifie
 | Query outputs (CSV / Excel) | [Results](results/) |
 | Screenshots and execution checks | [Evidence](evidence/) |
 | Charts and supporting workbooks | [Visualizations](visualizations/) |
-| Team presentation | `Presentation/` (to be uploaded after final team review) |
+| Team presentation | [Final PowerPoint](Presentation/European_Soccer_BI_Presentation.pptx) |
 
 ## SQL Business Questions and Findings
 
@@ -133,7 +133,7 @@ Generative AI tools supported data-preparation and Azure migration planning, Git
 - **Octavio Pedraza:** O1–O4, Stored Procedure, offensive analysis and visualization, presentation coordination.
 - **Henry Regalado:** H1–H4, SQL View, home/away, defense and tactical analysis, visualizations.
 
-**Presentation:** approximately 10 minutes for the team, followed by Q&A. The final slide deck will be published in `Presentation/`; the repository URL and teammate names are to be submitted in Canvas as instructed.
+**Presentation:** approximately 10 minutes for the team, followed by Q&A. The final team presentation is available in the Presentation/ folder; the repository URL and teammate names are to be submitted in Canvas as instructed.
 
 ## References
 
